@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alice Wong's CV: Semantic and Responsive HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        section {
+            min-height: 100vh; /* each section occupies 100% viewpoint height */
+            padding-top: 50px; /* add padding top of the sticky navbar */
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Alice Wong</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#section_home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section_education">Education</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section_skills">Skills</a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link" href="#section_hobbies">Hobbies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section_travel_experience">Travel Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section_contact_information">Contact Information</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="section_home">
+            <h1>Alice Wong</h1>
+             <table>
+                <tr>
+                    <td>
+                        <img src="alice_wong_basketball.jpg"
+                        alt="Basketball photo of Alice" />
+                    </td>
+                    <td>
+                        <img src="alice_wong_piano.jpg"
+                        alt="Piano photo of Alice "/>
+
+                    </td>
+                </tr>
+            </table>
+            <p>Year 1 Engineering Student 
+                <br>
+                Hong Kong University of Science and Technology (HKUST)
+            </p>
+        </section>
+
+
+        <section id="section_education">
+            <h2>Education</h2>
+            <ul>
+                <li>HKUST, Bachelor of Engineering (2023-present)</li>
+            </ul>
+        </section>
+        
+         <section id="section_skills">
+               <h2>Skills</h2>
+	<p>Proficient in programming languages such as Python, Java, and C++</p>
+
+         </section>
+
+         <section id="section_hobbies">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Basketball</li>
+                <li>Playing piano</li>
+                <li>Swimming</li>
+            </ul>
+         </section>
+
+         <section id="section_travel_experience">
+            <h2>Travel Experience</h2>
+            <p>Ordered by frequency</p>
+            <ol>
+                <li>China</li>
+                <li>Japan</li>
+                <li>United Kingdom (UK)</li>
+                <li>United States of America (USA)</li>
+            </ol>
+         </section>
+
+         <section id="section_contact_information">
+            <h2>Contact Information</h2>
+            <p>
+                <a href="https://instagram.com/alice.wong">Instagram</a> | 
+                <a href="mailto:alice.wong@email.com">Email </a><br>
+            </p>
+         </section>
+     
+
+
+        <br>
+    </main>
+    <footer class="bg-light text-center fixed-bottom">
+        <br>
+        <p class="container-fluid">&copy; Alice's Wong CV</p>
+        <br>
+    </footer>
+</body>
+
+</html>
